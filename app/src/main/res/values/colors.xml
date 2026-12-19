@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kb_background">#17181B</color>
+    <color name="key_normal">#34373C</color>
+    <color name="key_pressed">#51555C</color>
+    <color name="key_special">#232529</color>
+    <color name="key_special_pressed">#3A3D43</color>
+    <color name="key_text">#FFFFFF</color>
+    <color name="key_text_dim">#B8BCC4</color>
+    <color name="accent">#E0B95B</color>
+    <color name="accent_dark">#2A2416</color>
+    <color name="chip">#26292E</color>
+    <color name="chip_pressed">#3A3E45</color>
+    <color name="chip_stroke">#3D4148</color>
+    <color name="toolbar_active_text">#17181B</color>
+    <color name="screen_background">#121316</color>
+    <color name="screen_card">#1E2024</color>
+    <color name="status_ok">#6FCF97</color>
+    <color name="status_todo">#F2C94C</color>
+</resources>

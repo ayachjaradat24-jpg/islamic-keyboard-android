@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كيبورد إسلامي</string>
+    <string name="ime_name">كيبورد إسلامي</string>
+    <string name="subtype_arabic">العربية</string>
+    <string name="subtype_english">English</string>
+
+    <!-- Keyboard -->
+    <string name="tool_azkar">أذكار</string>
+    <string name="tool_ayah">آية</string>
+    <string name="tool_hadith">حديث</string>
+    <string name="tool_fatwa">فتوى</string>
+    <string name="key_paste">لصق</string>
+    <string name="key_space_ar">العربية</string>
+    <string name="key_space_en">English</string>
+    <string name="close_search">إغلاق البحث</string>
+    <string name="hint_azkar">اختر بابًا، أو اكتب للبحث في الأذكار</string>
+    <string name="hint_ayah">اكتب كلمات من الآية، أو اسم السورة ورقم الآية</string>
+    <string name="hint_hadith">اكتب كلمات من الحديث</string>
+    <string name="hint_fatwa">اكتب موضوع الفتوى</string>
+    <string name="searching">جارٍ البحث…</string>
+    <string name="no_results">لا توجد نتائج</string>
+    <string name="load_error">تعذّر قراءة ملف البيانات</string>
+    <string name="nothing_to_paste">الحافظة فارغة</string>
+    <string name="grade_in_text">التخريج في نص الحديث</string>
+    <string name="grade_label">الدرجة</string>
+    <string name="surah">سورة</string>
+    <string name="times">مرات</string>
+    <string name="source_hisn">حصن المسلم</string>
+    <string name="source_islamweb">إسلام ويب</string>
+    <string name="fatwa_number">فتوى رقم</string>
+
+    <!-- Setup screen -->
+    <string name="setup_title">كيبورد إسلامي</string>
+    <string name="setup_intro">لوحة مفاتيح عربية وإنجليزية، ومعها آيات وأحاديث وفتاوى وأذكار تُدرج في أي تطبيق.</string>
+    <string name="step1">١. فعّل لوحة المفاتيح</string>
+    <string name="step1_button">افتح إعدادات لوحات المفاتيح</string>
+    <string name="step2">٢. اخترها لوحةً للكتابة</string>
+    <string name="step2_button">اختر لوحة المفاتيح</string>
+    <string name="status_enabled">مفعّلة</string>
+    <string name="status_not_enabled">غير مفعّلة بعد</string>
+    <string name="status_selected">هي اللوحة الحالية</string>
+    <string name="status_not_selected">ليست اللوحة الحالية</string>
+    <string name="style_title">شكل المفاتيح</string>
+    <string name="style_rounded">مستديرة (سامسونج)</string>
+    <string name="style_flat">مسطّحة (آيفون)</string>
+    <string name="background_title">خلفية اللوحة</string>
+    <string name="pick_image">اختر صورة</string>
+    <string name="remove_image">أزل الصورة</string>
+    <string name="image_saved">حُفظت الصورة خلفيةً للوحة</string>
+    <string name="image_failed">تعذّر فتح الصورة</string>
+    <string name="attach_source">أرفق المصدر مع النص المُدرج</string>
+    <string name="try_title">جرّب هنا</string>
+    <string name="try_hint">اكتب هنا لتجربة اللوحة</string>
+    <string name="sources_title">مصادر البيانات</string>
+    <string name="sources_body">القرآن الكريم: نص تنزيل (tanzil.net).\nالأحاديث: صحيح البخاري، وسنن أبي داود بأحكام الألباني، والأربعون النووية، والأربعون القدسية — من مشروع hadith-api المفتوح.\nالأذكار: حصن المسلم.\nالفتاوى: عناوين وأسئلة وروابط من إسلام ويب (islamweb.net)، والجواب الكامل في صفحة الفتوى.\nكل البيانات محفوظة في التطبيق، ولا يتصل بالإنترنت.</string>
+    <string name="bg_dark">داكن</string>
+    <string name="bg_night">ليلي</string>
+    <string name="bg_green">أخضر</string>
+    <string name="bg_maroon">عنابي</string>
+    <string name="bg_violet">بنفسجي</string>
+    <string name="bg_black">أسود</string>
+</resources>

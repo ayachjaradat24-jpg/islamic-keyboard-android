@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The whole keyboard. Keys keep their left-to-right order in both languages, so the root is forced LTR. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/keyboard_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/kb_background"
+    android:layoutDirection="ltr"
+    android:orientation="vertical"
+    android:paddingLeft="3dp"
+    android:paddingTop="6dp"
+    android:paddingRight="3dp"
+    android:paddingBottom="6dp">
+
+    <!-- Islamic toolbar: أذكار، آية، حديث، فتوى -->
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layoutDirection="rtl"
+        android:orientation="horizontal"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:id="@+id/btn_azkar"
+            style="@style/ToolbarButton"
+            android:text="@string/tool_azkar" />
+
+        <TextView
+            android:id="@+id/btn_ayah"
+            style="@style/ToolbarButton"
+            android:text="@string/tool_ayah" />
+
+        <TextView
+            android:id="@+id/btn_hadith"
+            style="@style/ToolbarButton"
+            android:text="@string/tool_hadith" />
+
+        <TextView
+            android:id="@+id/btn_fatwa"
+            style="@style/ToolbarButton"
+            android:text="@string/tool_fatwa" />
+    </LinearLayout>
+
+    <!-- Search bar: shows what the keys type while a toolbar tool is open. -->
+    <LinearLayout
+        android:id="@+id/search_bar"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginLeft="2dp"
+        android:layout_marginRight="2dp"
+        android:background="@drawable/search_bg"
+        android:gravity="center_vertical"
+        android:layoutDirection="rtl"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/search_text"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical|right"
+            android:maxLines="1"
+            android:paddingStart="14dp"
+            android:paddingEnd="8dp"
+            android:textColor="@color/key_text"
+            android:textDirection="rtl"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/btn_close"
+            android:layout_width="44dp"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/close_search"
+            android:padding="9dp"
+            android:src="@drawable/ic_close" />
+    </LinearLayout>
+
+    <!-- Results: chips that insert their text into the field being edited. -->
+    <FrameLayout
+        android:id="@+id/results_area"
+        android:layout_width="match_parent"
+        android:layout_height="84dp"
+        android:layoutDirection="rtl"
+        android:visibility="gone">
+
+        <HorizontalScrollView
+            android:id="@+id/results_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="false"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/results_container"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp" />
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/results_message"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:textColor="@color/key_text_dim"
+            android:textSize="14sp"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <!-- Five key rows, filled by IslamicKeyboardService for the current language or symbol page. -->
+    <LinearLayout
+        android:id="@+id/row_numbers"
+        style="@style/KeyRow"
+        android:layout_height="42dp" />
+
+    <LinearLayout
+        android:id="@+id/row_1"
+        style="@style/KeyRow" />
+
+    <LinearLayout
+        android:id="@+id/row_2"
+        style="@style/KeyRow" />
+
+    <LinearLayout
+        android:id="@+id/row_3"
+        style="@style/KeyRow" />
+
+    <LinearLayout
+        android:id="@+id/row_bottom"
+        style="@style/KeyRow" />
+</LinearLayout>

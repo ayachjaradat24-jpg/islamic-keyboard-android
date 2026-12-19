@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/setup_title"
+            android:textColor="@color/accent"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="4dp"
+            android:text="@string/setup_intro"
+            android:textColor="@color/key_text_dim"
+            android:textSize="15sp" />
+
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupHeading"
+                android:text="@string/step1" />
+
+            <TextView
+                android:id="@+id/status_enabled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btn_enable"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/step1_button" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupHeading"
+                android:text="@string/step2" />
+
+            <TextView
+                android:id="@+id/status_selected"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btn_select"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/step2_button" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupHeading"
+                android:text="@string/try_title" />
+
+            <EditText
+                android:id="@+id/try_field"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/try_hint"
+                android:inputType="textMultiLine"
+                android:minHeight="52dp"
+                android:textColor="@color/key_text"
+                android:textColorHint="@color/key_text_dim" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupHeading"
+                android:text="@string/style_title" />
+
+            <RadioGroup
+                android:id="@+id/style_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <RadioButton
+                    android:id="@+id/style_rounded"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/style_rounded"
+                    android:textColor="@color/key_text" />
+
+                <RadioButton
+                    android:id="@+id/style_flat"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/style_flat"
+                    android:textColor="@color/key_text" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupHeading"
+                android:text="@string/background_title" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/background_swatches"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <Button
+                android:id="@+id/btn_pick_image"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/pick_image" />
+
+            <Button
+                android:id="@+id/btn_remove_image"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="@string/remove_image"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/SetupCard">
+
+            <Switch
+                android:id="@+id/switch_source"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/attach_source"
+                android:textColor="@color/key_text"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupHeading"
+                android:text="@string/sources_title" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="5dp"
+                android:text="@string/sources_body"
+                android:textColor="@color/key_text_dim"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
